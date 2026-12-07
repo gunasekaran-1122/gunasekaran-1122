@@ -7,7 +7,7 @@
 <p align="center">
   📍 Chennai, Tamil Nadu, India
   <br/>
-  💼 Python Full Stack Developer Intern @ Uniq Technologies
+  💼 Python Full Stack Developer
 </p>
 
 <p align="center">
