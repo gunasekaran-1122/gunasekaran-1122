@@ -1,4 +1,4 @@
-# Hi 👋, I'm Guna Sekaran R
+<h1 align="center"> Hi 👋, I'm Guna Sekaran R </h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Python+Backend+Developer;Django+%7C+DRF+%7C+FastAPI;Full+Stack+Developer+with+React;AI+%26+Computer+Vision+Projects" alt="Typing SVG" />
@@ -54,7 +54,6 @@ I'm a Python Full Stack Developer interested in building scalable backend applic
 ### Frontend Development
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
@@ -80,7 +79,6 @@ I'm a Python Full Stack Developer interested in building scalable backend applic
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-  <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" />
 </p>
 
 ---
@@ -115,19 +113,6 @@ A full-stack application for downloading YouTube and Instagram videos and audio.
 **Technologies:** Django REST Framework, React, PostgreSQL, JWT, yt-dlp, FFmpeg.
 
 🔗 [View Project Repository](YOUR_VIDEOSAVER_REPO_LINK)
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
