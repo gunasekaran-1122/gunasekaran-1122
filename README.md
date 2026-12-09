@@ -17,7 +17,7 @@
   <a href="mailto:gunarobertkennedy@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://my-portfolio-vert-seven-98.vercel.app">
+  <a href="https://guna-portfolio-two.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="https://github.com/gunasekaran-1122">
