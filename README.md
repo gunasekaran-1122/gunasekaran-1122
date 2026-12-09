@@ -94,7 +94,7 @@ An AI-powered application that converts product videos into promotional teaser i
 
 **Technologies:** Python, FastAPI, React, PyTorch, OpenCV, Celery, Redis, PostgreSQL.
 
-🔗 [View Project Repository](YOUR_V2I_REPO_LINK)
+🔗 [View Project Repository](https://github.com/gunasekaran-1122/v2i-video-to-image-teaser-studio)
 
 ### 2. 💻 VideoSaver
 **Personal Project**
@@ -109,7 +109,7 @@ A full-stack application for downloading YouTube and Instagram videos and audio.
 
 **Technologies:** Django REST Framework, React, PostgreSQL, JWT, yt-dlp, FFmpeg.
 
-🔗 [View Project Repository](YOUR_VIDEOSAVER_REPO_LINK)
+🔗 [View Project Repository](https://github.com/gunasekaran-1122/video-saver)
 
 ---
 
